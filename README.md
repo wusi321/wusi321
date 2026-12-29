@@ -11,7 +11,7 @@
 
 ### 🚀 About Me
 
-(Personal website)[https://wusi321.dpdns.org/]
+[Personal website](https://wusi321.dpdns.org/)
 
 I'm **Wusi321**, a junior undergraduate student interested in embedded systems and robotics development.
 
