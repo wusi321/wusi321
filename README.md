@@ -11,7 +11,9 @@
 
 ### 🚀 About Me
 
-I'm **SulCunFur**, a junior undergraduate student interested in embedded systems and robotics development.
+(Personal website)[https://wusi321.dpdns.org/]
+
+I'm **Wusi321**, a junior undergraduate student interested in embedded systems and robotics development.
 
 I have hands-on experience across the robotics development workflow, including mechanical modeling, embedded control, Linux-based development, simulation, and software implementation. My current focus is building practical engineering capability through real robot projects, competition experience, and continuous technical exploration.
 
@@ -19,12 +21,11 @@ I have hands-on experience across the robotics development workflow, including m
 
 - **National First Prize** — ROBOCON National Undergraduate Robot Contest
 - **National Second Prize** — RoboCup China Open / National RoboCup Competition
-- (Personal website)[https://wusi321.dpdns.org/]
 
 <details>
   <summary><b>中文版个人简介（Click to expand）</b></summary>
 
-  <p>你好，我是 <b>SulCunFur</b>，一名大三本科生，主要关注嵌入式开发与机器人开发方向。</p>
+  <p>你好，我是 <b>Wusi321</b>，一名大三本科生，主要关注嵌入式开发与机器人开发方向。</p>
 
   <p>我拥有嵌入式开发和机器人开发全流程实战经验，参与过从机械结构设计、模型装配、URDF 导出，到机器人仿真、控制程序开发、嵌入式平台部署等环节的工程实践。</p>
 
