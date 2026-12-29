@@ -19,6 +19,7 @@ I have hands-on experience across the robotics development workflow, including m
 
 - **National First Prize** — ROBOCON National Undergraduate Robot Contest
 - **National Second Prize** — RoboCup China Open / National RoboCup Competition
+- (Personal website)[https://wusi321.dpdns.org/]
 
 <details>
   <summary><b>中文版个人简介（Click to expand）</b></summary>
@@ -29,7 +30,6 @@ I have hands-on experience across the robotics development workflow, including m
 
   <p>我曾获得 <b>ROBOCON 全国大学生机器人大赛一等奖</b>、<b>ROBOCUP 全国二等奖</b>等奖项。目前仍在持续积累机器人系统开发、嵌入式 Linux、仿真工具链和工程化协作方面的能力。</p>
   
-  <p>(Personal website)[https://wusi321.dpdns.org/]</p>
 
 </details>
 
