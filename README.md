@@ -28,6 +28,8 @@ I have hands-on experience across the robotics development workflow, including m
   <p>我拥有嵌入式开发和机器人开发全流程实战经验，参与过从机械结构设计、模型装配、URDF 导出，到机器人仿真、控制程序开发、嵌入式平台部署等环节的工程实践。</p>
 
   <p>我曾获得 <b>ROBOCON 全国大学生机器人大赛一等奖</b>、<b>ROBOCUP 全国二等奖</b>等奖项。目前仍在持续积累机器人系统开发、嵌入式 Linux、仿真工具链和工程化协作方面的能力。</p>
+  
+  <p>(Personal website)[https://wusi321.dpdns.org/]</p>
 
 </details>
 
